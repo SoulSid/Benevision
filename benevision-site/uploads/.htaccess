@@ -1,0 +1,5 @@
+# Le dossier uploads ne doit servir que des fichiers statiques, jamais exécuter de PHP.
+php_flag engine off
+<FilesMatch "\.(php|phtml|php3|php4|php5|pl|py|cgi)$">
+  Require all denied
+</FilesMatch>

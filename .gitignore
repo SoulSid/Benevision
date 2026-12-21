@@ -1,0 +1,22 @@
+# ----- Éléments locaux lourds (ne pas publier) -----
+/_devtools/
+/IMAGE/
+/Nouveau dossier/
+
+# ----- Outils / config locale de l'éditeur -----
+/.claude/
+
+# ----- Secrets & config générée à l'installation -----
+benevision-site/includes/config.php
+
+# ----- Uploads au runtime (on garde seulement le seed de démo) -----
+benevision-site/uploads/*
+!benevision-site/uploads/.htaccess
+!benevision-site/uploads/seed/
+
+# ----- Divers système -----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.log

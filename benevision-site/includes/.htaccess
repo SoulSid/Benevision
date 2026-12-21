@@ -1,0 +1,2 @@
+# Empêche l'accès direct au dossier includes (config, base, fonctions).
+Require all denied
