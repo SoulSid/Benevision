@@ -1,0 +1,13 @@
+# Démo statique de Bene Vision (le site PHP reste dans benevision-site/).
+# Le build assemble les pages HTML de demo-netlify/ avec les CSS, JS et photos
+# du site PHP, puis insère l'adresse réelle du site (variable URL de Netlify).
+
+[build]
+  publish = "dist"
+  command = """rm -rf dist && mkdir -p dist/uploads && cp -r demo-netlify/. dist/ && cp -r benevision-site/assets dist/assets && cp -r benevision-site/uploads/seed dist/uploads/seed && find dist -type f \\( -name '*.html' -o -name '*.xml' -o -name '*.txt' \\) -exec sed -i "s|https://site-url.invalid|$URL|g" {} +"""
+
+# Démo : ne pas indexer dans Google. À retirer pour une mise en ligne définitive.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
